@@ -5,4 +5,5 @@
 - [x] Als admin wil ik boeken kunnen toevoegen op een makkelijke manier
 - [x] Als admin wil ik ook boeken kunnen verwijderen op een makkelijke manier 
 - [x] Als admin wil ik ook boeken kunnen aanpassen op een makkelijke manier 
+- [x] Prijs kunnen verhogen met 10%
 - [ ] 
