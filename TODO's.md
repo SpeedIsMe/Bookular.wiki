@@ -1,7 +1,7 @@
 - [ ] Als developer wil ik dat mijn client getest is zodat ik weet of er iets fout gaat voor dat ik merge
 - [ ] Als developer wil ik dat mijn api getest is zodat ik weet of er iets fout gaat voor dat ik merge
 - [ ] Als gebruiker wil ik kunnen zoeken op authors
-- [ ] Als gebruiker wil ik kunnen zoeken op ISBN
+- [x] Als gebruiker wil ik kunnen zoeken op ISBN
 - [x] Als admin wil ik boeken kunnen toevoegen op een makkelijke manier
 - [x] Als admin wil ik ook boeken kunnen verwijderen op een makkelijke manier 
 - [x] Als admin wil ik ook boeken kunnen aanpassen op een makkelijke manier 
