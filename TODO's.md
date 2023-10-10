@@ -8,5 +8,5 @@
 - [x] Prijs kunnen verhogen met 10%
 - [x] Maak een stored procedure van de ApplyPercentage functie
 - [x] Kijk hoe je Database Triggers kan toepassen
-- [ ] Als de prijs aangepast word dat de oude prijs in een book_history table gezet wordt
+- [x] Als de prijs aangepast word dat de oude prijs in een book_history table gezet wordt
 - [ ] 
