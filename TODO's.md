@@ -6,4 +6,6 @@
 - [x] Als admin wil ik ook boeken kunnen verwijderen op een makkelijke manier 
 - [x] Als admin wil ik ook boeken kunnen aanpassen op een makkelijke manier 
 - [x] Prijs kunnen verhogen met 10%
+- [ ] Maak een stored procedure van de ApplyPercentage functie
+- [ ] Kijk hoe je Database Triggers kan toepassen
 - [ ] 
